@@ -51,9 +51,17 @@ alias gtacch="gtac updated changelog"
 alias gtaccl="gtac cleanup"
 alias gtacoi="gtac fixed typoi"
 alias gtacrel="gtac updated release date"
+alias gtacini="gtac initial"
 
 alias ideaignore="[[ -d .idea ]] && echo '*' > .idea/.gitignore; "
 alias nogit="[[ -f .gitignore ]] || echo '*' > .gitignore"
+
+alias adg="gh ado2gh"
+alias adgmig="adg migrate-repo"
+alias adgrecman="adg reclaim-mannequin" 
+alias adgcsvman="adg generate-mannequin-csv" 
+alias adgrew="adg rewire-pipeline" 
+alias adgsrv="adg share-service-connection" 
 
 git_checkout_latest_release() {
   # Example array of branches (in real usage, this would come from `git branch -r`)
